@@ -1,31 +1,29 @@
-# 👋 Hello, I'm Dr. Shanlong Ding (丁善龙)
+# Shanlong Ding
 
-> Technical Officer (Data Analytics), World Health Organization (WPRO)  
-> PhD in Medicine | R & Shiny Developer | SDG/UHC Indicators | Health Security Systems  
-> Driven by structure, sovereignty, and sharp precision.
+I work on health information and data science at the WHO Regional Office for the
+Western Pacific. I build tools for health indicator monitoring, reproducible
+analysis in R, and data visualization.
 
----
+## Selected public projects
 
-I’m a data scientist and public health strategist currently working at the **World Health Organization, Western Pacific Regional Office (WPRO)**. With a strong background in medicine and health policy, I focus on **developing analytical systems and data platforms** to support evidence-based decision-making, particularly in the areas of:
+- **[DSIR](https://github.com/shanlong-who/DSIR)** — An R package on CRAN for
+  global health data work: WHO Global Health Observatory (GHO) and UN Sustainable
+  Development Goals (SDG) API clients, country metadata, and reusable `ggplot2`
+  and `flextable` themes.
 
-- **SDG health indicators** (3.8.1, 3.8.2)
-- **SPAR/JEE analytics** for IHR monitoring
-- **Excess mortality and CRVS data pipelines**
-- **Metadata architecture and R-based automation**
+- **[cataScience](https://github.com/shanlong-who/cataScience)** — An interactive
+  R Shiny training app covering data import, cleaning, visualization, basic
+  statistics, and responsible use of AI assistants.
 
-### 🛠 Technical Skills
-- **R Language** (Advanced): `ggplot2`, `data.table`, `Shiny`, `Quarto`, `echarts4r`, `tidymodels`
-- **Dashboards & Reporting**: R Markdown, `xaringan`, interactive Shiny platforms
-- **Health Information Systems**: SCORE, GPW14, CRVS, DHIS2, WHO indicator frameworks
-- **Visualization & Communication**: Technical briefs, GIS mapping, regional/national-level reporting
+- **[exmort](https://github.com/shanlong-who/exmort)** — An R Shiny application
+  for all-cause and excess mortality analysis using weekly or monthly death
+  counts, with baseline models, plots, and downloadable reports.
 
----
+- **[DSIR Health Data Skills](https://github.com/shanlong-who/dsir-health-data-skills)** —
+  Skills and plugin packages for natural-language discovery and retrieval of
+  WHO GHO and UN SDG data, with source metadata and CSV/JSON exports. No R runtime
+  is required.
 
-### 🌏 Recent Projects
-- [SPAR & JEE Global Dashboard](https://github.com/Claireasstronaut/SPARdashboard):  
-  A global interactive platform analyzing preparedness metrics across WHO regions.
-
-- [Regional Vision Metadata System (WPRO internal)]  
-  Bridging GPW14 outcome indicators with regional data strategy.
-
-🌀 *“I believe in data sovereignty, precision, and building systems that last.”*
+[DSIR documentation](https://shanlong-who.github.io/DSIR/) ·
+[DSIR on CRAN](https://cran.r-project.org/package=DSIR) ·
+[Notes on R and health data](https://github.com/shanlong-who/DSIR-blog)
