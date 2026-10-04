@@ -26,4 +26,4 @@ analysis in R, and data visualization.
 
 [DSIR documentation](https://shanlong-who.github.io/DSIR/) ·
 [DSIR on CRAN](https://cran.r-project.org/package=DSIR) ·
-[Notes on R and health data](https://github.com/shanlong-who/DSIR-blog)
+[Notes on R and health data](https://shanlong-who.github.io/DSIR-blog/)
