@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="248" viewBox="0 0 1100 248" role="img" aria-labelledby="title desc">
+  <title id="title">Shanlong Ding · Global health data scientist</title>
+  <desc id="desc">A small cat watches a rising data series cross a turquoise globe.</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2="0.2">
+      <stop stop-color="#0b223e"/><stop offset=".65" stop-color="#103556"/><stop offset="1" stop-color="#075557"/>
+    </linearGradient>
+    <linearGradient id="area" x2="0" y2="1">
+      <stop stop-color="#55e8cc" stop-opacity=".32"/><stop offset="1" stop-color="#55e8cc" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#99e4e7" opacity=".22"/>
+    </pattern>
+  </defs>
+  <rect width="1100" height="248" rx="18" fill="url(#sky)"/>
+  <path d="M620 10h463v228H620z" fill="url(#grid)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <path d="M48 52h36" fill="none" stroke="#6de7ce" stroke-width="4" stroke-linecap="round"/>
+    <text x="101" y="59" fill="#8df3db" font-size="19" font-weight="700" letter-spacing="3">GLOBAL HEALTH DATA SCIENTIST</text>
+    <text x="43" y="143" fill="#fff" font-size="76" font-weight="700" letter-spacing="-2">Shanlong Ding</text>
+    <text x="48" y="201" fill="#d8e8f3" font-size="24">R packages  ·  Mortality estimation  ·  AI for health</text>
+  </g>
+  <g transform="translate(873 124) rotate(-20)" stroke="#7fe1d5" stroke-width="1.4" fill="none" opacity=".52">
+    <circle r="103" fill="#125469" fill-opacity=".5"/>
+    <ellipse rx="76" ry="103"/><ellipse rx="37" ry="103"/>
+    <path d="M0 -103V103 M-103 0h206 M-95 -40Q0 -17 95 -40 M-95 40Q0 63 95 40 M-71 -74Q0 -56 71 -74 M-71 74Q0 92 71 74"/>
+  </g>
+  <path d="M665 173L728 149 776 163 841 108 887 133 943 80 988 98 1047 43V236H665Z" fill="url(#area)"/>
+  <path d="M665 173L728 149 776 163 841 108 887 133 943 80 988 98 1047 43" fill="none" stroke="#6aebd1" stroke-linejoin="round" stroke-width="4"/>
+  <g fill="#effffb" stroke="#0c5860" stroke-width="3">
+    <circle cx="665" cy="173" r="6"/><circle cx="728" cy="149" r="6"/><circle cx="776" cy="163" r="6"/><circle cx="841" cy="108" r="6"/><circle cx="887" cy="133" r="6"/><circle cx="943" cy="80" r="6"/><circle cx="988" cy="98" r="6"/>
+  </g>
+  <circle cx="1047" cy="43" r="15" fill="#ffce81" opacity=".2"/>
+  <circle cx="1047" cy="43" r="7" fill="#ffce81"/>
+  <g fill="#ffda9c" transform="translate(704 83)">
+    <path d="M-9 69Q-14 55 -3 43Q-11 38 -10 29L-9 15L1 23Q7 20 13 23L22 15L21 31Q21 41 12 44Q19 52 17 59Z"/>
+    <path d="M-4 64C-38 88 -41 49 -28 48" fill="none" stroke="#ffda9c" stroke-width="6" stroke-linecap="round"/>
+    <g fill="#113450"><circle cx="5" cy="32" r="1.7"/><circle cx="16" cy="31" r="1.7"/><path d="M9 35h4l-2 2z"/></g>
+  </g>
+</svg>
